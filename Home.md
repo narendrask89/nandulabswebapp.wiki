@@ -13,7 +13,6 @@ No message available.
 
 Solution:
 Add Dependency
-                <dependency>
-			<groupId>org.apache.tomcat.embed</groupId>
-			<artifactId>tomcat-embed-jasper</artifactId>
-		</dependency>
+groupId:org.apache.tomcat.embed
+artifactId:tomcat-embed-jasper
+		
