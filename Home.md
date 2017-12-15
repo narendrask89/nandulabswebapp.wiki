@@ -9,7 +9,8 @@ Whitelabel Error Page
 This application has no explicit mapping for /error, so you are seeing this as a fallback.
 Sat Dec 16 00:29:49 IST 2017
 There was an unexpected error (type=Not Found, status=404).
-No message available
+No message available.
+
 Solution:
 Add Dependency
                 <dependency>
